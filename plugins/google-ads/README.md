@@ -16,7 +16,7 @@ In Claude Code:
 
 **With your files.** Export your campaigns, search terms or products from Google Ads, add them to the chat and ask. No account with us is needed. One file is enough to start, and Claude says which checks that file allows.
 
-**With your account connected.** Sign in to PerfoAtlas and connect Google Ads at https://app.perfoatlas.com/audit/free. Claude then reads the numbers itself, already added up, so nothing has to be exported. Free: one Google Ads account, read only, one review a month. There is a daily maximum for all free reviews together. When it is reached, files still work.
+**With your account connected.** Sign in to PerfoAtlas and connect Google Ads at https://app.perfoatlas.com/audit/free. Claude then reads the numbers itself, already added up, so nothing has to be exported. Free: one Google Ads account, read only, one review a week. There is a daily maximum for all free reviews together. When it is reached, files still work.
 
 ## What you can ask
 
