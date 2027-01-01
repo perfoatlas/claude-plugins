@@ -1,6 +1,6 @@
 ---
 name: trends
-description: Checks the "Trends" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks why results went up or down, which campaign carries the account, or what spends without bringing anything. For online stores, lead generation and local businesses, on a connected account or on exported files.
+description: "Checks the \"Trends\" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks why results went up or down, which campaign carries the account, or what spends without bringing anything. For online stores, lead generation and local businesses, on a connected account or on exported files."
 ---
 
 # Trends

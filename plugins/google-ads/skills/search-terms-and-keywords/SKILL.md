@@ -1,6 +1,6 @@
 ---
 name: search-terms-and-keywords
-description: Checks the "Search terms and keywords" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks which searches or keywords waste money, what to block, or which searches they miss. For online stores, lead generation and local businesses, on a connected account or on exported files.
+description: "Checks the \"Search terms and keywords\" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks which searches or keywords waste money, what to block, or which searches they miss. For online stores, lead generation and local businesses, on a connected account or on exported files."
 ---
 
 # Search terms and keywords

@@ -1,6 +1,6 @@
 ---
 name: account-settings
-description: Checks the "Account settings" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks if a Google Ads account is set up well, how much goes to their own brand name, whether campaigns are split too thin, or what Google changes by itself. For online stores, lead generation and local businesses, on a connected account or on exported files.
+description: "Checks the \"Account settings\" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks if a Google Ads account is set up well, how much goes to their own brand name, whether campaigns are split too thin, or what Google changes by itself. For online stores, lead generation and local businesses, on a connected account or on exported files."
 ---
 
 # Account settings

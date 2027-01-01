@@ -1,6 +1,6 @@
 ---
 name: shopping-and-merchant-center
-description: Checks the "Shopping and Merchant Center" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks which products sell or only cost money, why products are rejected, or what is wrong with their product feed. For online stores, lead generation and local businesses, on a connected account or on exported files.
+description: "Checks the \"Shopping and Merchant Center\" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks which products sell or only cost money, why products are rejected, or what is wrong with their product feed. For online stores, lead generation and local businesses, on a connected account or on exported files."
 ---
 
 # Shopping and Merchant Center

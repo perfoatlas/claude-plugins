@@ -1,6 +1,6 @@
 ---
 name: tracking
-description: Checks the "Tracking" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks if Google Ads counts sales, leads or calls correctly, sees two different sales numbers, or wants to know which results steer the bidding. For online stores, lead generation and local businesses, on a connected account or on exported files.
+description: "Checks the \"Tracking\" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks if Google Ads counts sales, leads or calls correctly, sees two different sales numbers, or wants to know which results steer the bidding. For online stores, lead generation and local businesses, on a connected account or on exported files."
 ---
 
 # Tracking

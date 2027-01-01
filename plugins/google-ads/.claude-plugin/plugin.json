@@ -6,6 +6,7 @@
   "author": { "name": "PerfoAtlas", "url": "https://perfoatlas.com" },
   "homepage": "https://perfoatlas.com/mcp",
   "privacyPolicyUrl": "https://perfoatlas.com/privacypolicy",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": ["google ads", "google ads audit", "ppc", "adwords", "performance max", "pmax", "google shopping", "negative keywords", "search terms", "wasted spend", "roas", "lead generation", "local business"]
 }

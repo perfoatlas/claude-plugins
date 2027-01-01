@@ -1,6 +1,6 @@
 ---
 name: demand-gen-and-video
-description: Checks the "Demand Gen and video" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks about Demand Gen or YouTube ads: channels that lose money, too few videos or images, missing audiences. For online stores, lead generation and local businesses, on a connected account or on exported files.
+description: "Checks the \"Demand Gen and video\" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks about Demand Gen or YouTube ads: channels that lose money, too few videos or images, missing audiences. For online stores, lead generation and local businesses, on a connected account or on exported files."
 ---
 
 # Demand Gen and video

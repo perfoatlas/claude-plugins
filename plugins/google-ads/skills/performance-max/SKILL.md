@@ -1,6 +1,6 @@
 ---
 name: performance-max
-description: Checks the "Performance Max" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks anything about Performance Max (PMax), also a general question: where its money goes, whether to exclude or block the own brand name in it, its budget or target, which products or asset groups waste spend. For online stores, lead generation and local businesses, on a connected account or on exported files.
+description: "Checks the \"Performance Max\" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks anything about Performance Max (PMax), also a general question: where its money goes, whether to exclude or block the own brand name in it, its budget or target, which products or asset groups waste spend. For online stores, lead generation and local businesses, on a connected account or on exported files."
 ---
 
 # Performance Max

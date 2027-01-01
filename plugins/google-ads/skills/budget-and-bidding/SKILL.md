@@ -1,6 +1,6 @@
 ---
 name: budget-and-bidding
-description: Checks the "Budget and bidding" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks if a budget, bid or target is right, which campaign deserves more money, or why a campaign does not spend. For online stores, lead generation and local businesses, on a connected account or on exported files.
+description: "Checks the \"Budget and bidding\" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks if a budget, bid or target is right, which campaign deserves more money, or why a campaign does not spend. For online stores, lead generation and local businesses, on a connected account or on exported files."
 ---
 
 # Budget and bidding

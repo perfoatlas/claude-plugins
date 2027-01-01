@@ -1,6 +1,6 @@
 ---
 name: account-review
-description: Reviews a whole Google Ads account, area by area, with the PerfoAtlas audit checklist, and ends with the five things to fix first. Use when someone asks for an audit, a review or a health check of their Google Ads, or asks what to fix. For online stores, lead generation and local businesses.
+description: "Reviews a whole Google Ads account, area by area, with the PerfoAtlas audit checklist, and ends with the five things to fix first. Use when someone asks for an audit, a review or a health check of their Google Ads, or asks what to fix. For online stores, lead generation and local businesses."
 ---
 
 # Google Ads account review

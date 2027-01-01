@@ -1,6 +1,6 @@
 ---
 name: ads-and-landing-pages
-description: Checks the "Ads and landing pages" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks if their ads or landing pages are good enough, why an ad is refused, or which page sells badly. For online stores, lead generation and local businesses, on a connected account or on exported files.
+description: "Checks the \"Ads and landing pages\" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks if their ads or landing pages are good enough, why an ad is refused, or which page sells badly. For online stores, lead generation and local businesses, on a connected account or on exported files."
 ---
 
 # Ads and landing pages

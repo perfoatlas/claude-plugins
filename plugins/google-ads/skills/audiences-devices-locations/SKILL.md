@@ -1,6 +1,6 @@
 ---
 name: audiences-devices-locations
-description: Checks the "Audiences, devices and locations" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks which devices, countries, places, hours, age groups or audiences cost too much. For online stores, lead generation and local businesses, on a connected account or on exported files.
+description: "Checks the \"Audiences, devices and locations\" part of a Google Ads account with the PerfoAtlas audit checklist. Use when someone asks which devices, countries, places, hours, age groups or audiences cost too much. For online stores, lead generation and local businesses, on a connected account or on exported files."
 ---
 
 # Audiences, devices and locations
