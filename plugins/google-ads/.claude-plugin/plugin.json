@@ -5,6 +5,7 @@
   "description": "Review a Google Ads account with the PerfoAtlas audit checklist: tracking, budgets and bids, wasted searches, Performance Max, Shopping, ads, audiences and trends. For online stores, lead generation and local businesses. Works on your connected account or on exported files. It only looks, it changes nothing.",
   "author": { "name": "PerfoAtlas", "url": "https://perfoatlas.com" },
   "homepage": "https://perfoatlas.com/mcp",
+  "privacyPolicyUrl": "https://perfoatlas.com/privacypolicy",
   "license": "MIT",
   "keywords": ["google ads", "google ads audit", "ppc", "adwords", "performance max", "pmax", "google shopping", "negative keywords", "search terms", "wasted spend", "roas", "lead generation", "local business"]
 }
