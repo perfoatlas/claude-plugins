@@ -6,7 +6,7 @@
     {
       "name": "perfoatlas-google-ads",
       "source": "./plugins/google-ads",
-      "description": "Review a Google Ads account with the PerfoAtlas audit checklist. For online stores, lead generation and local businesses. It only looks, it changes nothing."
+      "description": "Review a Google Ads account with the PerfoAtlas audit checklist. For online stores, lead generation and local businesses. Gives you a list of what to fix first."
     }
   ]
 }
