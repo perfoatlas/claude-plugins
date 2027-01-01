@@ -63,7 +63,15 @@ The plugin connects to the PerfoAtlas server. Which tools you get depends on you
 - In Merchant Center: send product titles and details.
 - In PerfoAtlas: save brand rules, margin and alert settings, mark alerts as done, save or delete drafts, and send the PerfoAtlas team a short note about something it can't do yet.
 
-Changes in Google Ads and Merchant Center show a form first and wait for your approval. You can choose to let small Google Ads changes through without the form, one account at a time. From Claude Code, the tools that change Google Ads or Merchant Center don't work. Some AI jobs use PerfoAtlas credits; the price is shown first.
+Each change in Google Ads or Merchant Center shows a form with what will change, and waits for your approval. From Claude Code, the tools that change Google Ads or Merchant Center don't work.
+
+## What can cost money, and the limits
+
+**Your Google Ads spend: $0 can be added without your approval.** Raising a budget, a bid or a target, turning a campaign on and making a new campaign each need your approval in a form, every time.
+
+**Small changes without a form.** Off at first, and you switch it on yourself for one account. Then these can go through without a form, at most 20 a day: block up to 10 searches, pause a keyword or an ad that had no sales in 30 days, or lower a daily budget, by at most 20% in 7 days. None of them raises what you spend. To switch it off, say "ask me every time".
+
+**PerfoAtlas credits.** On a paid plan, jobs done by PerfoAtlas's own AI use credits you already have. Claude shows the price first. If you say not to ask the price again, more questions in that talk can use credits for up to an hour, each at that price or less. Credits never refill by themselves: at 0, the jobs stop. Your card is never charged from Claude. More credits are bought in the PerfoAtlas app, 1,500 for $25.
 
 ## Our own promotion
 

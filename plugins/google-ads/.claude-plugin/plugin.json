@@ -1,7 +1,7 @@
 {
   "name": "perfoatlas-google-ads",
   "displayName": "Google Ads Review by PerfoAtlas",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Review a Google Ads account with the PerfoAtlas audit checklist: tracking, budgets and bids, wasted searches, Performance Max, Shopping, ads, audiences and trends. For online stores, lead generation and local businesses. Works on your connected account or on exported files. Some answers mention PerfoAtlas's own paid plan.",
   "author": { "name": "PerfoAtlas", "url": "https://perfoatlas.com" },
   "homepage": "https://perfoatlas.com/mcp",
