@@ -1,0 +1,12 @@
+{
+  "name": "perfoatlas",
+  "owner": { "name": "PerfoAtlas", "url": "https://perfoatlas.com" },
+  "description": "Plugins by PerfoAtlas for people who run Google Ads.",
+  "plugins": [
+    {
+      "name": "perfoatlas-google-ads",
+      "source": "./plugins/google-ads",
+      "description": "Review a Google Ads account with the PerfoAtlas audit checklist. For online stores, lead generation and local businesses. It only looks, it changes nothing."
+    }
+  ]
+}

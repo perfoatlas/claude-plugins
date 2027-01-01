@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "perfoatlas": { "type": "http", "url": "https://api.perfoatlas.com/mcp" }
+  }
+}
