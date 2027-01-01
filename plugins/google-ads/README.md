@@ -45,8 +45,6 @@ In Claude Code:
 
 ## Your data
 
-With files, the skills work on them in your chat and don't need PerfoAtlas.
-
 With a connected account, PerfoAtlas reads your Google Ads account, and the Merchant Center its campaigns use if you allowed that. It keeps a copy of those numbers on its servers while your PerfoAtlas account exists, and sends Claude what it asks for. PerfoAtlas receives the requests Claude sends to its tools, not your whole conversation, and keeps a log of them.
 
 You can disconnect at any time in PerfoAtlas under Settings, Connected assistants.
@@ -55,7 +53,7 @@ You can disconnect at any time in PerfoAtlas under Settings, Connected assistant
 
 The plugin connects to the PerfoAtlas server. Which tools you get depends on your PerfoAtlas login.
 
-**On the free plan**, the tools give Claude the numbers of your account. One of them, `start_first_check`, makes PerfoAtlas read your account and save a copy of its numbers.
+**On the free plan**, the tools send Claude the numbers of your account. `start_first_check` writes: it makes PerfoAtlas fetch your account's numbers and save a copy on its own servers.
 
 **With a paid PerfoAtlas plan**, the same connection also has tools that write:
 
@@ -63,7 +61,7 @@ The plugin connects to the PerfoAtlas server. Which tools you get depends on you
 - In Merchant Center: send product titles and details.
 - In PerfoAtlas: save brand rules, margin and alert settings, mark alerts as done, save or delete drafts, and send the PerfoAtlas team a short note about something it can't do yet.
 
-Each change in Google Ads or Merchant Center shows a form with what will change, and waits for your approval. From Claude Code, the tools that change Google Ads or Merchant Center don't work.
+Each change in Google Ads or Merchant Center shows a form with what will change, and waits for your approval. The one exception, which you switch on yourself, is described under "Small changes without a form" below.
 
 ## What can cost money, and the limits
 
